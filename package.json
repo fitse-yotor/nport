@@ -1,6 +1,6 @@
 {
   "name": "nport",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "description": "Free & open source ngrok alternative - Tunnel HTTP/HTTPS connections via Cloudflare Edge with custom subdomains",
   "type": "module",
   "main": "dist/index.js",
@@ -63,9 +63,9 @@
     }
   ],
   "scripts": {
-    "build": "node scripts/build.js",
-    "dev": "node scripts/build.js --watch",
-    "start": "node dist/index.js",
+    "build": "node init && node scripts/build.js",
+    "dev": "node init && node scripts/build.js --watch",
+    "start": "node init && node dist/index.js",
     "postinstall": "node scripts/postinstall.js",
     "test": "vitest run",
     "test:watch": "vitest",

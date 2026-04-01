@@ -8,13 +8,10 @@ dist/
 bin/
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *.swn
@@ -34,3 +31,7 @@ coverage/
 
 # NPort user config (only for development)
 # Note: This is created in user's home directory, not in the project
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
