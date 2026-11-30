@@ -4,11 +4,11 @@
   "description": "the website for nport tool",
   "main": "script.js",
   "scripts": {
-    "build:css": "node init && npx tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --minify",
-    "dev:css": "node init && npx tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --watch",
-    "build": "node init && npm run build:css && node minify.js",
+    "build:css": "npx tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --minify",
+    "dev:css": "npx tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --watch",
+    "build": "npm run build:css && node minify.js",
     "minify": "node minify.js",
-    "dev": "node init && npm run dev:css",
+    "dev": "npm run dev:css",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "tuanngocptn",
